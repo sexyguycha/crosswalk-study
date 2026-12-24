@@ -56,6 +56,9 @@ python run_simulation.py && python analyze_data.py
 | `results-tables.md` | 결과 전체 표(마크다운) |
 | `validation-comparison.md` | 검증 방법·표·해석·한계 |
 | `bongpyeong-crosswalks.md` | 봉평면 실제 횡단보도 후보 2곳 + 현장 조사 체크리스트 |
+| `field-checklist.md` | 봉평면 2곳 현장 실측 기록표(줄자·스톱워치 3회·표지·보행자 수)·사진 3장 체크리스트·안전 수칙 |
+| `info-request-draft.md` | 정보공개포털(open.go.kr) 정보공개청구 초안 2건(평창군청·평창경찰서) + 접수 절차 |
+| `school-survey-draft.md` | 교내 '평균의 함정' 사전→자료→사후 설문 문항·A/B 대조 설계·1분 체감 활동·집계표 |
 | `literature-data.md` | 공식 기준·국내외 문헌·겨울 노면·여름 빗길 문헌 정리 |
 | `plots/` | 그림 1~6 |
 | `poster-plan.md` | 포스터 설계서(A0 세로, 13~14 pt) |
